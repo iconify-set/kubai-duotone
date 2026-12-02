@@ -1,0 +1,28 @@
+{
+    "prefix": "kubai-duotone",
+    "name": "Kubai Two-tone",
+    "total": 802,
+    "author": {
+        "name": "Kubai087",
+        "url": "https://github.com/kubai087/kubai-icons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/kubai087/kubai-icons/blob/master/LICENSE-ICONS"
+    },
+    "samples": [
+        "rainbow",
+        "toggle",
+        "hanger",
+        "circle-dot",
+        "loader"
+    ],
+    "height": 24,
+    "category": "UI 24px",
+    "tags": [
+        "Has Padding",
+        "Uses Stroke"
+    ],
+    "palette": false
+}
