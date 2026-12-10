@@ -619,6 +619,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cpu */
     case Cpu = 'kubai-duotone:cpu';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cream-jar */
+    case CreamJar = 'kubai-duotone:cream-jar';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:credit-card */
     case CreditCard = 'kubai-duotone:credit-card';
 
@@ -1228,6 +1231,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:link */
     case Link = 'kubai-duotone:link';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:lipstick */
+    case Lipstick = 'kubai-duotone:lipstick';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:list */
     case List = 'kubai-duotone:list';
 
@@ -1357,6 +1363,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:minimize */
     case Minimize = 'kubai-duotone:minimize';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:mirror */
+    case Mirror = 'kubai-duotone:mirror';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:modem */
     case Modem = 'kubai-duotone:modem';
 
@@ -1422,6 +1431,9 @@ enum KubaiDuotone: string
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:nail */
     case Nail = 'kubai-duotone:nail';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:nail-polish */
+    case NailPolish = 'kubai-duotone:nail-polish';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:navigation */
     case Navigation = 'kubai-duotone:navigation';
@@ -1527,6 +1539,9 @@ enum KubaiDuotone: string
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:percent */
     case Percent = 'kubai-duotone:percent';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:perfume */
+    case Perfume = 'kubai-duotone:perfume';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:person-standing */
     case PersonStanding = 'kubai-duotone:person-standing';
@@ -1710,6 +1725,9 @@ enum KubaiDuotone: string
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:rewind */
     case Rewind = 'kubai-duotone:rewind';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:ring-light */
+    case RingLight = 'kubai-duotone:ring-light';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:road */
     case Road = 'kubai-duotone:road';
