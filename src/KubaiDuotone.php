@@ -268,6 +268,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:brick-phone */
     case BrickPhone = 'kubai-duotone:brick-phone';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:brick-wall */
+    case BrickWall = 'kubai-duotone:brick-wall';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:bridge */
     case Bridge = 'kubai-duotone:bridge';
 
@@ -576,6 +579,9 @@ enum KubaiDuotone: string
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:comb */
     case Comb = 'kubai-duotone:comb';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:combination-lock */
+    case CombinationLock = 'kubai-duotone:combination-lock';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:command */
     case Command = 'kubai-duotone:command';
@@ -1174,6 +1180,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:key-card */
     case KeyCard = 'kubai-duotone:key-card';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:key-round */
+    case KeyRound = 'kubai-duotone:key-round';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:keyboard */
     case Keyboard = 'kubai-duotone:keyboard';
 
@@ -1266,6 +1275,9 @@ enum KubaiDuotone: string
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:lock-open */
     case LockOpen = 'kubai-duotone:lock-open';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:locker */
+    case Locker = 'kubai-duotone:locker';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:log-in */
     case LogIn = 'kubai-duotone:log-in';
@@ -1825,6 +1837,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:search-sparkle */
     case SearchSparkle = 'kubai-duotone:search-sparkle';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:security-key */
+    case SecurityKey = 'kubai-duotone:security-key';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:send */
     case Send = 'kubai-duotone:send';
 
@@ -1944,6 +1959,9 @@ enum KubaiDuotone: string
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:smart-bulb */
     case SmartBulb = 'kubai-duotone:smart-bulb';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:smart-lock */
+    case SmartLock = 'kubai-duotone:smart-lock';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:smartphone */
     case Smartphone = 'kubai-duotone:smartphone';
