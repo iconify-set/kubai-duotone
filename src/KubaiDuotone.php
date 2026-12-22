@@ -22,6 +22,9 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:activity */
     case Activity = 'kubai-duotone:activity';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:adult-content */
+    case AdultContent = 'kubai-duotone:adult-content';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:air-conditioner */
     case AirConditioner = 'kubai-duotone:air-conditioner';
 
@@ -526,8 +529,17 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud */
     case Cloud = 'kubai-duotone:cloud';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-alert */
+    case CloudAlert = 'kubai-duotone:cloud-alert';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-backup */
+    case CloudBackup = 'kubai-duotone:cloud-backup';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-check */
     case CloudCheck = 'kubai-duotone:cloud-check';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-cog */
+    case CloudCog = 'kubai-duotone:cloud-cog';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-download */
     case CloudDownload = 'kubai-duotone:cloud-download';
@@ -538,8 +550,14 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-lightning */
     case CloudLightning = 'kubai-duotone:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-lock */
+    case CloudLock = 'kubai-duotone:cloud-lock';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-moon */
     case CloudMoon = 'kubai-duotone:cloud-moon';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-off */
+    case CloudOff = 'kubai-duotone:cloud-off';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-rain */
     case CloudRain = 'kubai-duotone:cloud-rain';
@@ -553,8 +571,14 @@ enum KubaiDuotone: string
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-sun-rain */
     case CloudSunRain = 'kubai-duotone:cloud-sun-rain';
 
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-sync */
+    case CloudSync = 'kubai-duotone:cloud-sync';
+
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-upload */
     case CloudUpload = 'kubai-duotone:cloud-upload';
+
+    /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:cloud-x */
+    case CloudX = 'kubai-duotone:cloud-x';
 
     /** @see https://icones.js.org/collection/kubai-duotone?icon=kubai-duotone:clover */
     case Clover = 'kubai-duotone:clover';

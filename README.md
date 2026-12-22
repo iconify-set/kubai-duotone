@@ -49,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `kubai-duotone` |
-| Icons | 814 |
+| Icons | 822 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [Kubai087](https://github.com/kubai087/kubai-icons) |
 | License | [MIT](https://github.com/kubai087/kubai-icons/blob/master/LICENSE-ICONS) (`MIT`) |
